@@ -246,7 +246,7 @@ r.Post("/webhooks/stripe", paymentHandler.HandleStripeWebhook)
 
 ---
 
-### Inventory Reservation System,
+### Inventory Reservation System
 
 This template already includes a robust reservation system:
 
